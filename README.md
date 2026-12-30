@@ -18,3 +18,10 @@ A power-system concept project that sheds (disconnects) lower-priority electrica
 
 ## Concepts Used
 Load management, relay switching, power-system reliability, and control logic.
+
+## Test Scenarios
+
+- Normal supply: all priority levels remain connected and indicators match the actual relay states.
+- Limited supply: non-essential loads disconnect first, then lower-priority loads if the shortage continues.
+- Recovery: reconnect loads in reverse priority order with a short delay to avoid a sudden inrush.
+- Fail-safe: if the controller loses power, essential loads should not depend on software alone to stay supplied.
